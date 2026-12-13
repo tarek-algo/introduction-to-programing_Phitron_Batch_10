@@ -1,17 +1,11 @@
 # 🚀 Phitron CSE Fundamentals – Batch 10
 
+![Phitron Banner](https://img.shields.io/badge/PHITRON-CSE%20FUNDAMENTALS-06B6D4?style=for-the-badge)
+![Batch](https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge)
+![Language](https://img.shields.io/badge/LANGUAGE-C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-LEARNING-16A34A?style=for-the-badge)
 
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PHITRON-CSE%20FUNDAMENTALS-06B6D4?style=for-the-badge](https://img.shields.io/badge/PHITRON-CSE%20FUNDAMENTALS-06B6D4?style=for-the-badge)" alt="Phitron CSE Fundamentals"/>
-&#x20; \<img src="[https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge](https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge)" alt="Batch 10"/>
-&#x20; \<img src="[https://img.shields.io/badge/LANGUAGE-C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/LANGUAGE-C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C Language"/>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-LEARNING-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-LEARNING-16A34A?style=for-the-badge)" alt="Learning"/>
-\</p>
-
-\<p align="center">
-&#x20; \<b>LEARN • CODE • PRACTICE • SOLVE • IMPROVE\</b>
-\</p>
+**LEARN • CODE • PRACTICE • SOLVE • IMPROVE**
 
 ---
 
@@ -43,51 +37,45 @@ I believe that consistency, patience, and regular practice are the keys to becom
 
 ## 🎓 Course Information
 
-| Attribute            | Details                  |
-| :------------------- | :----------------------- |
-| Course               | Phitron CSE Fundamentals |
-| Platform             | Phitron                  |
-| Batch                | Batch 10                 |
-| Semester             | 1st Semester             |
-| Programming Language | C                        |
-| IDE                  | Visual Studio Code       |
-| Version Control      | Git & GitHub             |
-| Main Focus           | Programming Fundamentals |
-| Learning Goal        | Problem Solving & DSA    |
+| Attribute | Details |
+|:---|:---|
+| Course | Phitron CSE Fundamentals |
+| Platform | Phitron |
+| Batch | Batch 10 |
+| Semester | 1st Semester |
+| Programming Language | C |
+| IDE | Visual Studio Code |
+| Version Control | Git & GitHub |
+| Main Focus | Programming Fundamentals |
+| Learning Goal | Problem Solving & DSA |
 
 ---
 
 ## 📊 Course Progress
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/WEEK-05-061A2B?style=for-the-badge](https://img.shields.io/badge/WEEK-05-061A2B?style=for-the-badge)" alt="5 Weeks"/>
-&#x20; \<img src="[https://img.shields.io/badge/MODULES-20-0891B2?style=for-the-badge](https://img.shields.io/badge/MODULES-20-0891B2?style=for-the-badge)" alt="20 Modules"/>
-&#x20; \<img src="[https://img.shields.io/badge/PRACTICE-ONGOING-06B6D4?style=for-the-badge](https://img.shields.io/badge/PRACTICE-ONGOING-06B6D4?style=for-the-badge)" alt="Practice Ongoing"/>
-\</p>
+![Weeks](https://img.shields.io/badge/WEEK-05-061A2B?style=for-the-badge)
+![Modules](https://img.shields.io/badge/MODULES-20-0891B2?style=for-the-badge)
+![Practice](https://img.shields.io/badge/PRACTICE-ONGOING-06B6D4?style=for-the-badge)
 
-| Progress Overview |  Details |
-| :---------------- | :------: |
-| Course Weeks      |     5    |
-| Main Modules      |    20    |
-| Practice Sessions |     9    |
-| Assignments       |     3    |
-| Exams             |     2    |
-| Current Status    | Learning |
+| Progress Overview | Details |
+|:---|:---:|
+| Course Weeks | 5 |
+| Main Modules | 20 |
+| Practice Sessions | 9 |
+| Assignments | 3 |
+| Exams | 2 |
+| Current Status | Learning |
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,vscode,git,github&theme=dark](https://skillicons.dev/icons?i=c,vscode,git,github\&theme=dark)" alt="C, VS Code, Git and GitHub"/>
-\</p>
+![C](https://img.shields.io/badge/C-Programming-00599C?style=flat-square&logo=c&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square&logo=github&logoColor=white)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/C-Programming-00599C?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/C-Programming-00599C?style=flat-square\&logo=c\&logoColor=white)" alt="C"/>
-&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</p>
+![Tech Stack](https://skillicons.dev/icons?i=c,vscode,git,github&theme=dark)
 
 ---
 
@@ -159,40 +147,35 @@ I believe that consistency, patience, and regular practice are the keys to becom
 
 This repository is organized to keep my learning journey structured.
 
-| Category          | Description                         |
-| :---------------- | :---------------------------------- |
-| Module Practice   | Daily module-based coding exercises |
-| Problem Solving   | Solutions to programming problems   |
-| Assignments       | Course assignments and tasks        |
-| Practice Sessions | Additional coding exercises         |
-| Exams             | Exam-related solutions and practice |
+| Category | Description |
+|:---|:---|
+| Module Practice | Daily module-based coding exercises |
+| Problem Solving | Solutions to programming problems |
+| Assignments | Course assignments and tasks |
+| Practice Sessions | Additional coding exercises |
+| Exams | Exam-related solutions and practice |
 
 ---
 
 ## 📈 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=code-with-tarek&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4](https://github-readme-stats.vercel.app/api?username=code-with-tarek\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&icon_color=06B6D4)" height="180" alt="GitHub Statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-tarek&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4](https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-tarek\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=06B6D4)" height="180" alt="Top Languages"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=code-with-tarek&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-tarek&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4)
 
 ---
 
 ## 🔥 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=code-with-tarek&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4](https://streak-stats.demolab.com?user=code-with-tarek\&theme=tokyonight\&hide_border=true\&ring=06B6D4\&fire=06B6D4\&currStreakLabel=06B6D4)" alt="GitHub Contribution Streak"/>
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=code-with-tarek&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4)
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=code-with-tarek&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=code-with-tarek\&bg_color=0d1117\&color=06B6D4\&line=0891B2\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="GitHub Contribution Graph"/>
-\</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=code-with-tarek&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/code-with-tarek](https://github.com/code-with-tarek)">     \<img src="[https://img.shields.io/badge/GitHub-code--with--tarek-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-code--with--tarek-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-code--with--tarek-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/code-with-tarek)
 
 ---
 
@@ -210,12 +193,7 @@ I will keep updating this repository as I learn new concepts, complete modules, 
 
 ---
 
-\<p align="center">
-&#x20; \<b>💻 CODE • LEARN • PRACTICE • REPEAT 🚀\</b>
-\</p>
+**💻 CODE • LEARN • PRACTICE • REPEAT 🚀**
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my repository!
-\</p>
-
+⭐ Thanks for visiting my repository!
 
