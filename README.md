@@ -3,11 +3,11 @@
 ![Phitron Banner](https://img.shields.io/badge/PHITRON-CSE%20FUNDAMENTALS-06B6D4?style=for-the-badge)
 ![Batch](https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge)
 ![Language](https://img.shields.io/badge/LANGUAGE-C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Status](https://img.shields.io/badge/STATUS-LEARNING-16A34A?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge)
 
 **LEARN • CODE • PRACTICE • SOLVE • IMPROVE**
 
---
+---
 
 ## 👨‍💻 About This Repository
 
@@ -26,9 +26,10 @@ I believe that consistency, patience, and regular practice are the keys to becom
 - [Course Information](#-course-information)
 - [Course Progress](#-course-progress)
 - [Technologies and Tools](#-technologies--tools)
-- [Course Modules](#-course-modules--progress)
-- [Learning Goals](#-my-learning-goals)
+- [Course Modules & Progress](#-course-modules--progress)
+- [My Learning Goals](#-my-learning-goals)
 - [Repository Contents](#-repository-contents)
+- [How to Run the Code](#-how-to-run-the-code)
 - [GitHub Statistics](#-github-statistics)
 - [Contribution Activity](#-contribution-activity)
 - [Connect With Me](#-connect-with-me)
@@ -64,13 +65,14 @@ I believe that consistency, patience, and regular practice are the keys to becom
 | Practice Sessions | 9 |
 | Assignments | 3 |
 | Exams | 2 |
-| Current Status | Learning |
+| Current Status | Completed |
 
 ---
 
 ## 🛠️ Technologies & Tools
 
 ![C](https://img.shields.io/badge/C-Programming-00599C?style=flat-square&logo=c&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-Compiler-A8B9CC?style=flat-square&logo=gnu&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square&logo=github&logoColor=white)
@@ -155,45 +157,12 @@ This repository is organized to keep my learning journey structured.
 | Practice Sessions | Additional coding exercises |
 | Exams | Exam-related solutions and practice |
 
----
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=code-with-tarek&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-tarek&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4)
-
----
-
-## 🔥 Contribution Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=code-with-tarek&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=code-with-tarek&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true)
-
----
-
-## 🌐 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-code--with--tarek-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/code-with-tarek)
-
----
-
-## 🚀 My Programming Journey
-
-**Current Focus:**
-
-- C Programming
-- Problem Solving
-- Data Structures & Algorithms
-- Competitive Programming
-- Logical Thinking
-
-I will keep updating this repository as I learn new concepts, complete modules, and solve more programming problems.
-
----
-
-**💻 CODE • LEARN • PRACTICE • REPEAT 🚀**
-
-⭐ Thanks for visiting my repository!
-
+```text
+├── Week-01/
+│   ├── Module-01/
+│   ├── Module-02/
+│   └── ...
+├── Week-02/
+├── Week-03/
+├── Week-04/
+└── Week-05/
