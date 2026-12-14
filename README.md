@@ -27,10 +27,11 @@ I believe that consistency, patience, and regular practice are the keys to becom
 - [Course Progress](#-course-progress)
 - [Technologies and Tools](#-technologies--tools)
 - [Course Modules & Progress](#-course-modules--progress)
+- [Key Concepts Covered](#-key-concepts-covered)
 - [My Learning Goals](#-my-learning-goals)
 - [Repository Contents](#-repository-contents)
 - [How to Run the Code](#-how-to-run-the-code)
-- [GitHub Statistics](#-github-statistics)
+- [GitHub & CP Statistics](#-github--cp-statistics)
 - [Contribution Activity](#-contribution-activity)
 - [Connect With Me](#-connect-with-me)
 
@@ -130,6 +131,16 @@ I believe that consistency, patience, and regular practice are the keys to becom
 
 ---
 
+## 🧠 Key Concepts Covered
+
+- **Control Flow & Logic:** Conditional branching, nested loops, and pattern printing.
+- **Arrays & Strings:** 1D/2D array manipulation, matrix operations, string handling, and frequency counting.
+- **Modular Programming:** User-defined functions, call-by-value vs. call-by-reference, and pointer arithmetic.
+- **Recursion:** Base cases, recursive call stack visualization, and array/string recursion.
+- **Online Judge Practice:** Solved beginner-to-intermediate problems on **Codeforces** (ICPC Assiut University Community Sheets).
+
+---
+
 ## 🎯 My Learning Goals
 
 - [x] Build basic programming fundamentals.
@@ -152,10 +163,10 @@ This repository is organized to keep my learning journey structured.
 | Category | Description |
 |:---|:---|
 | Module Practice | Daily module-based coding exercises |
-| Problem Solving | Solutions to programming problems |
+| Problem Solving | Solutions to Codeforces & practice problems |
 | Assignments | Course assignments and tasks |
 | Practice Sessions | Additional coding exercises |
-| Exams | Exam-related solutions and practice |
+| Exams | Mid-term and Final exam solutions |
 
 ```text
 ├── Week-01/
